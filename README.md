@@ -78,7 +78,7 @@ LIMIT 10
 This query examines the skills required for the highest-paying
 data analyst positions to identify valuable technical capabilities.
 
-![Top Paying Job Skills](assets\top-paying-job-skills.png)
+![Top Paying Job Skills](assets/top-paying-job-skills.png)
 *Bar graph visualizing the most frequently requested skills
 among the top-paying data analyst jobs.*
 
@@ -101,7 +101,7 @@ across data analyst job postings.
 This query calculates the average annual salary associated
 with each skill to identify skills linked to higher compensation.
 
-![Highest Paying Skills](assets\highest-paying-skills.png)
+![Highest Paying Skills](assets/highest-paying-skills.png)
 *Bar graph visualizing the most frequently requested skills
 among the top-paying data analyst jobs.*
 
